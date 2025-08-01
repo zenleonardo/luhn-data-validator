@@ -1,0 +1,51 @@
+# ===================================================================
+# Python Cache & Bytecode
+# Arquivos gerados pelo Python para performance. Não precisam ser versionados.
+# ===================================================================
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+
+# ===================================================================
+# Ambientes Virtuais (Virtual Environments)
+# A pasta com as bibliotecas do projeto, que devem ser instaladas e não enviadas.
+# ===================================================================
+.venv/
+venv/
+env/
+
+
+# ===================================================================
+# Arquivos de IDEs e Editores de Código
+# Configurações pessoais do seu editor.
+# ===================================================================
+.vscode/
+.idea/  # Para quem usa PyCharm
+.vs/    # Para quem usa Visual Studio
+
+
+# ===================================================================
+# Arquivos de Sistema Operacional
+# Arquivos de sistema gerados automaticamente pelo macOS e Windows.
+# ===================================================================
+.DS_Store
+Thumbs.db
+
+
+# ===================================================================
+# Arquivos de Configuração de Ambiente (MUITO IMPORTANTE)
+# Arquivos que guardam senhas, chaves de API e outras informações sensíveis.
+# ===================================================================
+.env
+.env.*
+!.env.example
+
+
+# ===================================================================
+# Arquivos de Teste e Cobertura
+# Caches e relatórios gerados por ferramentas de teste.
+# ===================================================================
+.pytest_cache/
+.coverage
